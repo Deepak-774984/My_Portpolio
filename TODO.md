@@ -1,0 +1,3 @@
+- [x] Step 1: Update index.html placeholder "ENTER SUBJECT" → "Description"
+- [x] Step 2: Test form submission (EmailJS functional)
+- [x] Step 3: Complete - Task done
